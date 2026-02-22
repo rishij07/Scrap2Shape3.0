@@ -1,0 +1,76 @@
+{
+  "project_info": {
+    "project_number": "323449550729",
+    "project_id": "scrap2shape",
+    "storage_bucket": "scrap2shape.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:323449550729:android:7854e3a288579a6d6e5358",
+        "android_client_info": {
+          "package_name": "com.example.scrap2shape"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "323449550729-edlp6u60fpiohmd5chbcodcgl4luipr1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBYmwEzUM5uWIOQs1NCDZXB6kXg8I0NOoY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "323449550729-edlp6u60fpiohmd5chbcodcgl4luipr1.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:323449550729:android:a738d24d3414af0f6e5358",
+        "android_client_info": {
+          "package_name": "com.example.scrap2shape10"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "323449550729-ou88l36c2gvk43cml9e97a29oehsn75n.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.scrap2shape10",
+            "certificate_hash": "a486c35477c02c85e398bc01c4cbec44a192f444"
+          }
+        },
+        {
+          "client_id": "323449550729-edlp6u60fpiohmd5chbcodcgl4luipr1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBYmwEzUM5uWIOQs1NCDZXB6kXg8I0NOoY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "323449550729-edlp6u60fpiohmd5chbcodcgl4luipr1.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

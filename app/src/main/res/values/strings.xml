@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Scrap2Shape</string>
+    <string name="submit_waste">Submit Waste</string>
+    <string name="wallet">Wallet</string>
+    <string name="leaderboard">Leaderboard</string>
+    <string name="tracking">Tracking</string>
+</resources>
